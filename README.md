@@ -4,7 +4,7 @@ I'm a developer who enjoys building apps and websites, exploring cybersecurity, 
 
 ## Languages
 
-![Tessa](https://img.shields.io/badge/Tessa%20(formerly%20CMinor)-6e40c9?style=for-the-badge)
+![Tessa](https://img.shields.io/badge/Tessa-6e40c9?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
