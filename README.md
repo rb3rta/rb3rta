@@ -2,6 +2,10 @@
 
 I'm a developer who enjoys building apps and websites, exploring cybersecurity, and experimenting with game modding. I also use AI-assisted development thoughtfully to learn faster, prototype ideas, and improve my workflow.
 
+[![Join Discord](https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gn8p3QTYxP)
+
+---
+
 ## Languages
 
 ![Tessa](https://img.shields.io/badge/Tessa-6e40c9?style=for-the-badge)
@@ -28,16 +32,8 @@ I'm a developer who enjoys building apps and websites, exploring cybersecurity, 
 ## GitHub Stats
 
 <p>
-<img src="https://github-readme-stats.vercel.app/api?username=rb3rta&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="rb3rta's GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rb3rta&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages">
-
-<br>
-
-<a href="https://discord.gg/YOUR_INVITE">
-  <img src="https://img.shields.io/badge/Join%20Discord-1a1b26?style=for-the-badge&logo=discord&logoColor=7aa2f7" alt="Join Discord">
-</a>
+  <img src="https://github-readme-stats.vercel.app/api?username=rb3rta&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="rb3rta's GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rb3rta&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages">
 </p>
 
 ---
-
-Thanks for stopping by!
