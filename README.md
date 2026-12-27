@@ -28,8 +28,14 @@ I'm a developer who enjoys building apps and websites, exploring cybersecurity, 
 ## GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=rb3rta&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="rb3rta's GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rb3rta&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages">
+<img src="https://github-readme-stats.vercel.app/api?username=rb3rta&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="rb3rta's GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rb3rta&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages">
+
+<br>
+
+<a href="https://discord.gg/YOUR_INVITE">
+  <img src="https://img.shields.io/badge/Join%20Discord-1a1b26?style=for-the-badge&logo=discord&logoColor=7aa2f7" alt="Join Discord">
+</a>
 </p>
 
 ---
